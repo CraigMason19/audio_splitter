@@ -9,7 +9,7 @@ This project allows you to process MP3 audio files by:
 3. Splitting a audio file using timestamps.
 
 ## 📋 Requirements
-- Python 3.x.
+- Python 3.12
 - Uses the [pydub](https://github.com/jiaaro/pydub) library for audio processing.
 - Requires [FFmpeg](https://ffmpeg.org/) to be installed; its path can be set in `config.json`.
 
