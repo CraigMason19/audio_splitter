@@ -13,21 +13,24 @@ if __name__ == "__main__":
 
 
     # Split into chunks
-    # split_length = 20
-    # split_into_chunks(filename, split_length)   
+    # -----------------
+    split_length = 20
+    split_into_chunks(filename, split_length)   
 
 
     # Extract section
+    # ---------------
     # start_time = Timestamp(0, 30, 0)
     # end_time = Timestamp(1, 0, 0)
     # export_section(filename, start_time, end_time)
 
 
     # Split on timestamps
-    timestamps = [
-        "0:00",
-        "17:00",
-        "21:00",
-    ]
+    # -------------------
+    # timestamps = [
+    #     "0:00",
+    #     "17:00",
+    #     "21:00",
+    # ]
 
-    split_on_timestamps(filename, timestamps)
+    # split_on_timestamps(filename, timestamps)
