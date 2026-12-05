@@ -26,7 +26,7 @@ pip install -r requirements.txt
 ```python
 split_into_chunks("my_podcast.mp3", 20)
 ```
-Splits audio into minute long chunks.
+Splits audio into X minute long chunks.
 
 ### Extracting a specific section
 ```python
